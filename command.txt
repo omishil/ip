@@ -1,0 +1,11 @@
+git branch // to check which branch
+git checkout -b New_branch_name
+then switch to main to check 
+
+by git checkout main
+switch back to feature by
+git checkout That_branch_name
+
+before merge ofc push the file
+//push
+now just git merge
