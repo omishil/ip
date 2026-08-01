@@ -8,4 +8,5 @@ git checkout That_branch_name
 
 before merge ofc push the file
 //push
-now just git merge
+now just git merge by going back to main
+then git merge That_branch_name
